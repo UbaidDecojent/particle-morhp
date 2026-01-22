@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+    background: #000;
+}
+
+/* Fixed canvas container - stays in view */
+#canvas-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 1;
+}
+
+#canvas-container canvas {
+    display: block;
+}
+
+/* Scroll container - creates scrollable space */
+#scroll-container {
+    position: relative;
+    height: 300vh;
+    /* 3x viewport height for scroll room */
+    z-index: 0;
+    pointer-events: none;
+}
